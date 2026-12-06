@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+# Coffres et sauvegardes : ne jamais versionner
+*.bin
+*.bin.bak
+*.tmp
+# QR codes TOTP (contiennent le secret)
+*.png
